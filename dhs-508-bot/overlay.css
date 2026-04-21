@@ -1,0 +1,47 @@
+#dhs-bot-overlay {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 300px;
+  background: #0a1628;
+  color: #e8eaf6;
+  border-radius: 14px;
+  padding: 16px 18px;
+  z-index: 999999;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+  border: 1px solid #1a3a6b;
+}
+#bot-title    { font-weight: bold; font-size: 14px; color: #64b5f6; margin-bottom: 8px; }
+#bot-module   { color: #90caf9; font-size: 11px; margin-bottom: 4px; min-height: 14px; word-break: break-word; }
+#bot-status   { color: #ffffff; font-size: 12px; margin-bottom: 4px; min-height: 16px; }
+#bot-progress { color: #a5d6a7; font-size: 11px; margin-bottom: 8px; }
+#bot-bar-wrap {
+  background: #1a3a6b;
+  border-radius: 8px;
+  height: 8px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+#bot-bar-fill {
+  background: linear-gradient(90deg, #1976d2, #42a5f5);
+  height: 100%;
+  border-radius: 8px;
+  transition: width 0.7s ease;
+  width: 0%;
+}
+#bot-stop-btn {
+  background: #b71c1c;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 0.3px;
+}
+#bot-stop-btn:hover { background: #d32f2f; }
+#bot-stop-btn:focus { outline: 2px solid #fff; outline-offset: 2px; }
